@@ -138,13 +138,13 @@ if core ~= 'esx' and core ~= 'qb' then
     return
 end
 
-if core == "esx" then
-    AddEventHandler('esx:playerLoaded', function(playerId)
-        SyncWeather(false, playerId)
-    end)
-elseif core == "qb" then
-    AddEventHandler('QBCore:Server:PlayerLoaded', function(Player)
-        SyncWeather(false, Player.PlayerData.source)
-    end)
-end
+-- if core == "esx" then
+--     AddEventHandler('esx:playerLoaded', function(playerId)
+--         SyncWeather(false, playerId)
+--     end)
+-- elseif core == "qb" then
+--     AddEventHandler('QBCore:Server:PlayerLoaded', function(Player)
+--         SyncWeather(false, Player.PlayerData.source)
+--     end)
+-- end
 
